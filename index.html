@@ -2,6 +2,11 @@
 layout: default
 ---
 
+{% assign now_page = site.pages | where: "url", "/now/" | first %}
+{% if now_page %}
+<p class="now-link"><a href="/now/">What I'm doing now</a> <time class="date" datetime="{{ now_page.updated | date_to_xmlschema }}">(updated {{ now_page.updated | date: "%b %-d, %Y" }})</time></p>
+{% endif %}
+
 {% if site.categories.talks.size != 0 %}
 <section class="post-list">
     <h1>Talks</h1>
