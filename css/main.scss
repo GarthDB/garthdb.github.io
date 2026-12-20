@@ -330,7 +330,18 @@ body {
 }
 
 .now-diagram {
-  margin: 1.5rem 0;
+  box-sizing: border-box;
+  max-width: 600px;
+  margin: 1.5rem auto;
+  padding: 0 30px;
+
+  img,
+  video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
   svg {
     width: 100%;
     height: auto;

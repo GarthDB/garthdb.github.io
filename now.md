@@ -15,16 +15,16 @@ Most of my time goes to [Spectrum Design Data](https://opensource.adobe.com/spec
 </figure>
 
 <figure class="now-diagram">
-<svg viewBox="0 0 640 90" role="img" aria-labelledby="chain-t" xmlns="http://www.w3.org/2000/svg" font-family="monospace" font-size="13">
+<svg viewBox="0 0 640 90" role="img" aria-labelledby="chain-t" xmlns="http://www.w3.org/2000/svg" font-family="monospace" font-size="11">
 <title id="chain-t">A button hover fill resolves through accent-background-color-hover, accent-color-1000, and blue-1000.</title>
 <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="currentColor"/></marker></defs>
 <g fill="none" stroke="currentColor" stroke-width="1.5">
-<rect x="4" y="25" width="190" height="40" rx="6"/><rect x="226" y="25" width="170" height="40" rx="6"/><rect x="428" y="25" width="120" height="40" rx="6"/>
-<line x1="194" y1="45" x2="224" y2="45" marker-end="url(#ar)"/><line x1="396" y1="45" x2="426" y2="45" marker-end="url(#ar)"/>
+<rect x="4" y="25" width="230" height="40" rx="6"/><rect x="262" y="25" width="140" height="40" rx="6"/><rect x="430" y="25" width="100" height="40" rx="6"/>
+<line x1="234" y1="45" x2="260" y2="45" marker-end="url(#ar)"/><line x1="402" y1="45" x2="428" y2="45" marker-end="url(#ar)"/>
 </g>
-<rect x="564" y="25" width="72" height="40" rx="6" fill="#1473e6"/>
-<line x1="548" y1="45" x2="562" y2="45" stroke="currentColor" stroke-width="1.5" marker-end="url(#ar)"/>
-<g fill="currentColor" text-anchor="middle"><text x="99" y="50">accent-background-color-hover</text><text x="311" y="50">accent-color-1000</text><text x="488" y="50">blue-1000</text></g>
+<rect x="558" y="25" width="72" height="40" rx="6" fill="#1473e6"/>
+<line x1="530" y1="45" x2="556" y2="45" stroke="currentColor" stroke-width="1.5" marker-end="url(#ar)"/>
+<g fill="currentColor" text-anchor="middle"><text x="119" y="49">accent-background-color-hover</text><text x="332" y="49">accent-color-1000</text><text x="480" y="49">blue-1000</text></g>
 </svg>
 <figcaption>One button fill, three hops. Change the middle token and the fill follows, while the color it points to stays put.</figcaption>
 </figure>
