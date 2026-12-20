@@ -328,3 +328,11 @@ body {
     background-size: 50px 50px;
   }
 }
+
+.now-diagram {
+  margin: 1.5rem 0;
+  svg { width: 100%; height: auto; display: block; }
+  figcaption { font-size: .85em; opacity: .75; margin-top: .5rem; }
+}
+
+.now-link { margin: 0 0 1.5rem; }
