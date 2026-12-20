@@ -9,7 +9,7 @@ updated: 2026-12-19
 
 Most of my time goes to [Spectrum Design Data](https://opensource.adobe.com/spectrum-design-data/), the open source effort to turn Spectrum's design decisions into structured data that both people and tools can read. We recently redesigned the website, and I'm proud of the result. The site now shows what a change to the data does, instead of only describing it.
 
-<figure class="now-diagram">
+<figure class="now-diagram now-wide">
 <a href="https://opensource.adobe.com/spectrum-design-data/"><img src="/img/design-data-site.png" alt="The Spectrum Design Data website home page, with a diagram showing the data between spectrum.adobe.com guidelines and the component libraries."></a>
 <figcaption>The redesigned Spectrum Design Data site.</figcaption>
 </figure>
@@ -46,7 +46,7 @@ We shipped [spec 5.0.0](https://github.com/adobe/spectrum-design-data/releases/t
 <figcaption>The share of the live foundation tokens each platform's <a href="https://github.com/adobe/spectrum-design-data/discussions/1375">manifest</a> says it ships, as of December 3.</figcaption>
 </figure>
 
-<figure class="now-diagram">
+<figure class="now-diagram now-wide">
 <video controls muted loop playsinline preload="metadata" width="100%"><source src="/img/design-data-cli-quickstart.webm" type="video/webm">Your browser can't play this video. <a href="/img/design-data-cli-quickstart.webm">Download it</a>.</video>
 <figcaption>The <a href="https://github.com/adobe/spectrum-design-data">design-data CLI</a> querying, validating, and describing the data.</figcaption>
 </figure>
