@@ -61,4 +61,4 @@ I've been running an orchestrator-style workflow. Agents do small jobs against v
 
 ## Talking and writing
 
-I joined Donnie D'Amato and Nate Baldwin on the [Wireframe podcast](https://www.youtube.com/@designsyshouse) to talk about design data. I'd like to write more here in 2027.
+I joined Donnie D'Amato on the [Wireframe podcast](https://www.youtube.com/@designsyshouse) to talk about design data, following Nate Baldwin's episode. I'd like to write more here in 2027.
