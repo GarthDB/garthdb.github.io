@@ -10,11 +10,11 @@
 
 {% assign pageurl = page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url %}
 
-{% assign twitterImage = site.twitter.image %}
-{% if page.twitter.image %}
-  {% assign twitterImage = page.twitter.image %}
+{% assign twitterImage = page.twitter.image | default: page.image.twitter %}
+{% assign twitterImageStart = twitterImage | slice: 0 %}
+{% if twitterImageStart == "/" %}
+  {% assign twitterImage = twitterImage | prepend: site.url %}
 {% endif %}
-{% assign twitterImage = twitterImage | prepend: site.url %}
 {% assign twitterCard = page.twitter.card | default: "summary" %}
 
 <head>
@@ -22,7 +22,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <title>{{ pagetitle }}</title>
   <meta name="viewport" content="width=device-width">
-  <meta name="description" content="{{ site.description }}">
+  <meta name="description" content="{{ pagedescription }}">
 
   <meta name="twitter:card" content="{{ twitterCard }}">
   <meta name="twitter:site" content="@garthdb">
@@ -34,6 +34,12 @@
   <meta property="og:description" content="{{ pagedescription }}">
   <meta property="og:image" content="{{ twitterImage }}">
   <meta property="og:url" content="{{ pageurl }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+  {% if twitterCard == "summary_large_image" %}
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  {% endif %}
 
   <link rel="canonical" href="{{ pageurl }}">
   <link rel="shortcut icon" href="/favicon.ico">
