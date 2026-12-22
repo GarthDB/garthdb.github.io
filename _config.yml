@@ -34,7 +34,7 @@ exclude:
 - LICENSE
 - CNAME
 baseurl:
-url: http://garthdb.com
+url: https://garthdb.com
 sass:
   sass_dir: css
   style: compressed

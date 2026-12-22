@@ -2,6 +2,10 @@
 title: Now
 permalink: "/now/"
 layout: page
+description: What I'm working on and thinking about at the moment.
+twitter:
+  card: summary_large_image
+  image: "/img/now-card.png"
 updated: 2026-12-19
 ---
 
