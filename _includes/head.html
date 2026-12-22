@@ -14,6 +14,8 @@
 {% if page.twitter.image %}
   {% assign twitterImage = page.twitter.image %}
 {% endif %}
+{% assign twitterImage = twitterImage | prepend: site.url %}
+{% assign twitterCard = page.twitter.card | default: "summary" %}
 
 <head>
   <meta charset="UTF-8">
@@ -22,12 +24,16 @@
   <meta name="viewport" content="width=device-width">
   <meta name="description" content="{{ site.description }}">
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="{{ twitterCard }}">
   <meta name="twitter:site" content="@garthdb">
   <meta name="twitter:title" content="{{ pagetitle }}">
   <meta name="twitter:description" content="{{ pagedescription }}">
   <meta name="twitter:image:src" content="{{ twitterImage }}">
   <meta name="twitter:url" content="{{ pageurl }}" />
+  <meta property="og:title" content="{{ pagetitle }}">
+  <meta property="og:description" content="{{ pagedescription }}">
+  <meta property="og:image" content="{{ twitterImage }}">
+  <meta property="og:url" content="{{ pageurl }}">
 
   <link rel="canonical" href="{{ pageurl }}">
   <link rel="shortcut icon" href="/favicon.ico">
